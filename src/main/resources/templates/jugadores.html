@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Jugadores</title>
+</head>
+<body>
+
+<h1>Lista de Jugadores</h1>
+
+<div th:each="jugador : ${jugadores}">
+
+    <h2 th:text="${jugador.nombre}"></h2>
+
+    <p>Edad: <span th:text="${jugador.edad}"></span></p>
+    <p>País: <span th:text="${jugador.pais}"></span></p>
+
+    <h3>Partidas</h3>
+
+    <ul>
+        <li th:each="partida : ${jugador.partidas}">
+            Juego: <span th:text="${partida.juego}"></span> |
+            Puntuación: <span th:text="${partida.puntuacion}"></span> |
+            Duración: <span th:text="${partida.duracionMinutos}"></span> min
+        </li>
+    </ul>
+
+</div>
+
+</body>
+</html>

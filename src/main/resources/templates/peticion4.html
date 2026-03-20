@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Peticion 4</title>
+</head>
+<body>
+
+<h1>Resultados</h1>
+
+<p>¿Hay jugadores sin partidas?</p>
+<p th:text="${sinPartidas}"></p>
+
+<p>¿Hay jugadores con más de una partida?</p>
+<p th:text="${masDeUnaPartida}"></p>
+
+<p>¿Ningún jugador tiene más de 3 partidas?</p>
+<p th:text="${masDeTresPartidas}"></p>
+
+</body>
+</html>
